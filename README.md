@@ -13,7 +13,6 @@ CourseGPT is an AI-powered platform that instantly generates personalized course
 - **Collapsible Sidebar** — Desktop sidebar collapses to icon-only mode
 - **Authentication** — Secure sign-in and user sessions via Clerk
 - **Explore Courses** — Browse all publicly published courses
-- **Mobile Friendly** — Responsive layout with mobile chapter drawer on course pages
 
 ---
 
